@@ -6,7 +6,7 @@ description: "Consulta y descarga de las tablas de ImpactU"
 <!-- Draft for Mintlify (D-016). Not published. -->
 
 API pública y de solo lectura sobre la copia relacional de ImpactU. No necesita autenticación. Admite 120 consultas
-por minuto por visitante, sin contar las que ya están guardadas en la cache.
+por minuto por visitante, sin contar las que ya están guardadas en la cache (configurable con `DATOS_CONSULTAS_POR_MINUTO`). `/sugerir` tiene su propio cupo de 600 por minuto (`DATOS_SUGERIR_POR_MINUTO`), fuera del general.
 
 | Tema | Qué es |
 |---|---|
